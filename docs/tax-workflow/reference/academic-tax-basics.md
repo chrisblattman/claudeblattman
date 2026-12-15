@@ -145,7 +145,7 @@ Tax thresholds, deduction limits, and credit amounts change annually. Rather tha
 
 | Topic | IRS Source |
 |-------|-----------|
-| Standard deduction amounts | [IRS Revenue Procedure (annual)](https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments) |
+| Standard deduction amounts | [IRS inflation adjustments by tax year](https://www.irs.gov/newsroom/inflation-adjusted-tax-items-by-tax-year) |
 | SALT deduction cap | Currently $10,000 — check for legislative changes |
 | Self-employment tax rate | [IRS SE Tax page](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) |
 | Estimated tax payment deadlines | [IRS Estimated Taxes](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) |

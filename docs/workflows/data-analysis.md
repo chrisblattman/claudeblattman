@@ -1,15 +1,13 @@
 ---
-description: Using an agent to clean data, write and run analysis code, and check the results. Not written yet.
+description: A worked example of checking a merge before using it for analysis.
 ---
 
 # The data analysis workflow
 
-!!! warning "Not written yet"
-    We plan to add a guide to using an agent for data work: cleaning and documenting a dataset, writing and running analysis code, and checking what comes out. Until then, the [AI resources for economists](../resources.md#ai-for-economists) collect tools and guides from other researchers.
+Suppose you have a baseline survey and a follow-up survey with one row per household in each. Before you ask an agent to estimate anything, give it a smaller job:
 
-If your data come from people, check your data agreement and ethics approval before you give an agent access. [When work restricts AI agents](../starter-kit/agents-at-work.md) has options for learning with approved tools.
+> Check that the household ID is unique in each survey. Count how many households appear in both, how many appear only at baseline, and how many appear only at follow-up. Save the code so I can run it again.
 
-## Related
+Those counts tell you what happened to your sample. A baseline household missing at follow-up could be a family you lost touch with or an ID that changed between surveys. Inspect a few unmatched records before deciding which explanation fits.
 
-- [Coding rules](coding-rules.md), also not written yet
-- [Deep research](deep-research.md), part of the [research checklist](../starter-kit/two-month-plan.md#research-a-question)
+For data about people, check what your data agreement and ethics approval allow before giving an agent access. See [using AI at work](../starter-kit/agents-at-work.md), [coding rules](coding-rules.md), and [resources for economists](../resources.md#ai-for-economists).
