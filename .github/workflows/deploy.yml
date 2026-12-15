@@ -18,6 +18,9 @@ jobs:
           python-version: 3.x
       - run: bash scripts/emit-public.sh --check
       - run: bash scripts/check-public-release.sh
-      - run: sudo apt-get install -y libcairo2-dev libfreetype6-dev libffi-dev libjpeg-dev libpng-dev libz-dev
+      - name: Install image build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2-dev libfreetype6-dev libffi-dev libjpeg-dev libpng-dev libz-dev
       - run: pip install -r requirements.txt
       - run: mkdocs gh-deploy --force
