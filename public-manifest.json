@@ -11,9 +11,9 @@
       "sha256": "2b7a6879aee908ad066ae300f1059a2dfe7cc47a62bda171eb63442ac7156773"
     },
     {
-      "bytes": 565,
+      "bytes": 654,
       "path": ".github/workflows/deploy.yml",
-      "sha256": "9eca5360bb22542ad7baa51f5bb9c0c82941502eb3bcd4ec11be366e0274f6f0"
+      "sha256": "9f1909bad6b692807654fce015fa7552bb6ab92b5aec3e7759fc7275c9d4f63a"
     },
     {
       "bytes": 2802,
