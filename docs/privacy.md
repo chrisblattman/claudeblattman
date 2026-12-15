@@ -33,7 +33,7 @@ This site teaches workflows using Claude Code, MCP integrations, and other AI to
 For data handling when using Claude Code and MCP integrations, see:
 
 - [Privacy & Setup (Tax Workflow)](tax-workflow/before-you-start/privacy-and-setup.md) — the most detailed treatment, covering data flow, API transmission, and what stays local
-- [Anthropic's privacy policy](https://www.anthropic.com/policies/privacy) — how Anthropic handles API data
+- [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) — how Anthropic handles API data
 - [MCP Setup](build-your-own/mcp-setup.md) — scope of each integration
 
 ## Questions

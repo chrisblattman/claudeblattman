@@ -7,15 +7,15 @@ hide:
 
 <span class="badge-teal">No Claude Code required</span>
 
-What building an AI workflow costs, who it makes sense for, and who should start smaller.
+I priced this setup in February 2026, when I used Claude Code for most of my work. I later [switched to Codex](../why-i-use-codex.md). The prices and plans below describe that earlier setup.
 
 ---
 
-## The Full Stack
+## My February 2026 setup
 
 *Prices as of February 2026 — AI tool pricing changes frequently. Verify at each tool's website for current rates.*
 
-Here's what my current setup costs per month:
+Here’s what I budgeted per month:
 
 | Tool | What It Does | Monthly Cost |
 |------|-------------|-------------|

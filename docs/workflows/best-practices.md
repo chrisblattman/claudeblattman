@@ -21,7 +21,7 @@ If you are getting started, follow the [essentials checklist](../index.md#my-abs
 
 For the walkthroughs, start with [Council and review](../starter-kit/occasional.md), then [Different AI models](council-models.md) and [Deep research](deep-research.md).
 
-The guide to [coding rules](coding-rules.md) is not written yet.
+For research code, start with the [coding rules example](coding-rules.md).
 
 ## Useful outside skills
 

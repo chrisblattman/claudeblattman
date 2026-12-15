@@ -105,7 +105,7 @@ The framework this site is built with. If you want to build something similar �
 
 ## AI for Economists
 
-This site focuses on project management, communication, and workflow automation. But the biggest wave of AI adoption in economics is around **data analysis, statistical coding, and empirical methods** — areas I haven't covered yet (coming soon). These are the essential resources for that side of the work.
+This site focuses on project management, communication, and workflow automation. But the biggest wave of AI adoption in economics is around **data analysis, statistical coding, and empirical methods** — topics that go beyond the [data analysis example](workflows/data-analysis.md) on this site. These are the essential resources for that side of the work.
 
 <h3 id="anton-korinek-generative-ai-for-economic-research">Anton Korinek — Generative AI for Economic Research</h3>
 
@@ -155,4 +155,4 @@ Resources for thinking about AI in research and professional work more broadly.
 
 <h2 id="contributing">Contributing</h2>
 
-Found a resource that should be here? Have a correction? Open an issue or start a discussion on [GitHub](https://github.com/chrisblattman/claudeblattman/discussions).
+Found a resource that should be here? Have a correction? [Send a suggestion](mailto:claudeblattman+feedback@gmail.com).

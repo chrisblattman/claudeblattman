@@ -1,13 +1,13 @@
 ---
-description: Standing instructions for when the agent writes code. Not written yet.
+description: Three instructions to give an agent before it writes code for a research project.
 ---
 
 # Coding rules
 
-!!! warning "Not written yet"
-    This page will cover standing instructions for when an agent writes code: which language and packages to use, what the agent may run on its own, and how results get checked before you rely on them. For now, the general guide to [rules and guidelines](../build-your-own/rules.md) applies. The [AI resources for economists](../resources.md#ai-for-economists) include coding tools from other researchers.
+Give the agent the same orientation you would give a new research assistant. Which script should they run first? Which files are originals? How would they know if their change broke something?
 
-## Related
+For example, a Stata project might have these [project instructions](../build-your-own/agents-md.md):
 
-- [The data analysis workflow](data-analysis.md), also not written yet
-- [Write persistent instructions](../build-your-own/agents-md.md)
+> Start with the master do-file. Read the raw data from the originals folder and write generated files to the output folder. After a change to the cleaning code, report the sample size and check whether the household ID is still unique.
+
+Use checks that fit your data. In a panel with several observations per household, the household ID alone should repeat. The [data analysis guide](data-analysis.md) gives an example of checking a merge.

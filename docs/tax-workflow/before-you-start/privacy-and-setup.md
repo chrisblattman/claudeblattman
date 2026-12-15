@@ -30,7 +30,7 @@ graph LR
 
 **What stays local:** Downloaded PDFs, generated spreadsheets, and your tax folder never leave your machine. Claude Code reads and writes them through local filesystem tools.
 
-**What goes to Anthropic's API:** The conversation context — which includes any text Claude reads from your documents. When Claude reads a W-2 PDF and extracts wage figures, those figures are sent to the API as part of the conversation. Anthropic's [data policy](https://www.anthropic.com/policies/privacy) states that API inputs are not used for model training, but you should read the current policy yourself.
+**What goes to Anthropic's API:** The conversation context — which includes any text Claude reads from your documents. When Claude reads a W-2 PDF and extracts wage figures, those figures are sent to the API as part of the conversation. Anthropic's [data policy](https://www.anthropic.com/legal/privacy) states that API inputs are not used for model training, but you should read the current policy yourself.
 
 **What goes through Google's API:** Gmail MCP searches and reads emails through Google's API. Google Sheets MCP reads spreadsheet data. These follow Google's existing data handling for your account.
 
@@ -63,7 +63,7 @@ The skills described in this case study are designed to **never need SSNs or ban
 
     - **Redact SSNs and account numbers** from PDFs before giving them to Claude (use your PDF editor's redaction tool, or black out and re-save)
     - **Or enter figures manually** instead of using PDF extraction for documents that contain SSNs (W-2s, 1099s, 1098s)
-    - Verify Anthropic's current data retention policy at [anthropic.com/policies](https://www.anthropic.com/policies) before proceeding
+    - Verify Anthropic's current data retention policy at [Anthropic’s terms and policies](https://www.anthropic.com/legal) before proceeding
 
 ### Decision 2: Will you use Gmail MCP for document collection?
 
@@ -80,7 +80,7 @@ The Gmail MCP advantage is significant for people with scattered documents acros
 
 Everything in this workflow runs through Claude Code on your local machine talking to Anthropic's API. There is no separate cloud service, no third-party tax platform, and no data stored beyond the API conversation window.
 
-After each session ends, Anthropic may retain API inputs for up to 30 days for safety monitoring per their current data retention policy — verify the latest terms at [anthropic.com/policies](https://www.anthropic.com/policies) before proceeding. Your local files persist.
+After each session ends, Anthropic may retain API inputs for up to 30 days for safety monitoring per their current data retention policy — verify the latest terms at [Anthropic’s terms and policies](https://www.anthropic.com/legal) before proceeding. Your local files persist.
 
 ---
 
